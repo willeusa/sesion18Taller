@@ -1,0 +1,7 @@
+id_venta,fecha,producto,cantidad,precio_unitario,total
+1,2026-04-10,Disco Duro SSD 1TB,2,120.00,240.00
+2,2026-04-10,Monitor 27 Pulgadas,1,350.00,350.00
+3,2026-04-11,Teclado Mecánico RGB,5,85.50,427.50
+4,2026-04-11,Ratón Ergonómico,3,45.00,135.00
+5,2026-04-12,Memoria RAM 16GB,4,90.00,360.00
+6,2026-04-12,Cable HDMI 2.1,10,15.00,150.00

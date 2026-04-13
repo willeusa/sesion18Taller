@@ -1,0 +1,6 @@
+[
+  {"timestamp": "2026-04-13T10:00:01Z", "level": "INFO", "message": "User 'admin' logged in successfully", "source_ip": "192.168.1.50"},
+  {"timestamp": "2026-04-13T10:05:22Z", "level": "WARN", "message": "High memory usage detected on Node-03", "usage_pct": 88},
+  {"timestamp": "2026-04-13T10:15:00Z", "level": "INFO", "message": "Heartbeat signal received from DataNode-01", "status": "UP"},
+  {"timestamp": "2026-04-13T10:20:45Z", "level": "ERROR", "message": "Failed to write block B-4521 to disk", "node": "DataNode-02"}
+]
